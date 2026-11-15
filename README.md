@@ -1,6 +1,7 @@
 App MNSR Digital
 
 Sobre o projeto:
+
 A App MNSR Digital é uma aplicação desenvolvida para melhorar a experiência dos visitantes do
 Museu Nacional Soares dos Reis, no Porto.
 
@@ -8,6 +9,7 @@ A aplicação pretende tornar a visita mais interessante e interativa, especialm
 famílias.
 
 Objetivo:
+
 A aplicação permite ao visitante:
 - Criar roteiros personalizados de acordo com o tempo disponível e os seus interesses;
 - Participar numa caça ao tesouro através de QR Codes;
@@ -15,6 +17,7 @@ A aplicação permite ao visitante:
 - Consultar a afluência das salas e receber sugestões de salas alternativas.
 
 Módulos:
+
 Módulo A — Roteiros
 Permite escolher um percurso de acordo com o tempo disponível e os interesses do visitante.
 
@@ -35,9 +38,11 @@ Equipa:
 - Tiago Almeida (42553)
 
 Tecnologias:
+
 As tecnologias utilizadas no projeto serão definidas pela equipa de acordo com os requisitos do
 projeto, o que foi ensinado e o que será acordado com o professor.
 
 Como executar:
+
 As instruções para executar o protótipo serão adicionadas quando a primeira versão funcional
 estiver disponível.
