@@ -1,17 +1,17 @@
 ## **Visão do Produto**
 
-**Problema**
+**Problema:**
 
 Os visitantes do Museu Nacional Soares dos Reis podem ter dificuldade em escolher um
 percurso adequado ao tempo disponível e aos seus interesses. Além disso, a visita pode tornar-
 se menos interativa para determinados públicos, especialmente jovens e famílias.
 
-**Público-alvo**
+**Público-alvo:**
 
 A aplicação destina-se aos visitantes do Museu Nacional Soares dos Reis, com especial atenção
 a jovens e famílias.
 
-**Solução**
+**Solução:**
 
 A App MNSR Digital pretende melhorar a experiência de visita através de roteiros
 personalizados, uma caça ao tesouro com QR Codes, um assistente de IA para responder a
